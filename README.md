@@ -56,4 +56,4 @@ To run: https://shiny-palmier-167dec.netlify.app
 
 1. Clone or download this repository:
    ```bash
-   git clone [https://github.com/Venkatanagireddy2271/flood-early-warning-system.git](https://github.com/Venkatanagireddy2271/flood-early-warning-system.git)
+   https://github.com/syamala24-rgb
